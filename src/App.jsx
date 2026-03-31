@@ -1,75 +1,75 @@
 import { useState, useEffect, useCallback, useRef, useMemo } from "react";
-import foto1 from "./assets/photos/foto1.jpg";
-import foto2 from "./assets/photos/foto2.jpg";
-import foto3 from "./assets/photos/foto3.jpg";
-import foto4 from "./assets/photos/foto4.jpg";
-import foto5 from "./assets/photos/foto5.jpg";
-import foto6 from "./assets/photos/foto6.jpg";
-import foto7 from "./assets/photos/foto7.jpg";
-import foto8 from "./assets/photos/foto8.jpg";
-import foto9 from "./assets/photos/foto9.jpg";
-import foto10 from "./assets/photos/foto10.jpg";
-import foto11 from "./assets/photos/foto11.jpg";
-import foto12 from "./assets/photos/foto12.jpg";
-import foto13 from "./assets/photos/foto13.jpg";
-import foto14 from "./assets/photos/foto14.jpg";
-import foto15 from "./assets/photos/foto15.jpg";
-import foto16 from "./assets/photos/foto16.jpg";
-import foto17 from "./assets/photos/foto17.jpg";
-import foto18 from "./assets/photos/foto18.jpg";
-import foto19 from "./assets/photos/foto19.jpg";
-import foto20 from "./assets/photos/foto20.jpg";
-import foto21 from "./assets/photos/foto21.jpg";
-import foto22 from "./assets/photos/foto22.jpg";
-import foto23 from "./assets/photos/foto23.jpg";
-import foto24 from "./assets/photos/foto24.jpg";
-import foto25 from "./assets/photos/foto25.jpg";
-import foto26 from "./assets/photos/foto26.jpg";
-import foto27 from "./assets/photos/foto27.jpg";
-import foto28 from "./assets/photos/foto28.jpg";
-import foto29 from "./assets/photos/foto29.jpg";
-import foto30 from "./assets/photos/foto30.jpg";
-import foto31 from "./assets/photos/foto31.jpg";
-import foto32 from "./assets/photos/foto32.jpg";
-import foto33 from "./assets/photos/foto33.jpg";
-import foto34 from "./assets/photos/foto34.jpg";
-import foto35 from "./assets/photos/foto35.jpg";
-import foto36 from "./assets/photos/foto36.jpg";
-import foto37 from "./assets/photos/foto37.jpg";
-import foto38 from "./assets/photos/foto38.jpg";
-import foto39 from "./assets/photos/foto39.jpg";
-import foto40 from "./assets/photos/foto40.jpg";
-import foto41 from "./assets/photos/foto41.jpg";
-import foto42 from "./assets/photos/foto42.jpg";
-import foto43 from "./assets/photos/foto43.jpg";
-import foto44 from "./assets/photos/foto44.jpg";
-import foto45 from "./assets/photos/foto45.jpg";
-import foto46 from "./assets/photos/foto46.jpg";
-import foto47 from "./assets/photos/foto47.jpg";
-import foto48 from "./assets/photos/foto48.jpg";
-import foto49 from "./assets/photos/foto49.jpg";
-import foto50 from "./assets/photos/foto50.jpg";
-import foto51 from "./assets/photos/foto51.jpg";
-import foto52 from "./assets/photos/foto52.jpg";
-import foto53 from "./assets/photos/foto53.jpg";
-import foto54 from "./assets/photos/foto54.jpg";
-import foto55 from "./assets/photos/foto55.jpg";
-import foto56 from "./assets/photos/foto56.jpg";
-import foto57 from "./assets/photos/foto57.jpg";
-import foto58 from "./assets/photos/foto58.jpg";
+import Foto1 from "./assets/photos/Foto1.jpg";
+import Foto2 from "./assets/photos/Foto2.jpg";
+import Foto3 from "./assets/photos/Foto3.jpg";
+import Foto4 from "./assets/photos/Foto4.jpg";
+import Foto5 from "./assets/photos/Foto5.jpg";
+import Foto6 from "./assets/photos/Foto6.jpg";
+import Foto7 from "./assets/photos/Foto7.jpg";
+import Foto8 from "./assets/photos/Foto8.jpg";
+import Foto9 from "./assets/photos/Foto9.jpg";
+import Foto10 from "./assets/photos/Foto10.jpg";
+import Foto11 from "./assets/photos/Foto11.jpg";
+import Foto12 from "./assets/photos/Foto12.jpg";
+import Foto13 from "./assets/photos/Foto13.jpg";
+import Foto14 from "./assets/photos/Foto14.jpg";
+import Foto15 from "./assets/photos/Foto15.jpg";
+import Foto16 from "./assets/photos/Foto16.jpg";
+import Foto17 from "./assets/photos/Foto17.jpg";
+import Foto18 from "./assets/photos/Foto18.jpg";
+import Foto19 from "./assets/photos/Foto19.jpg";
+import Foto20 from "./assets/photos/Foto20.jpg";
+import Foto21 from "./assets/photos/Foto21.jpg";
+import Foto22 from "./assets/photos/Foto22.jpg";
+import Foto23 from "./assets/photos/Foto23.jpg";
+import Foto24 from "./assets/photos/Foto24.jpg";
+import Foto25 from "./assets/photos/Foto25.jpg";
+import Foto26 from "./assets/photos/Foto26.jpg";
+import Foto27 from "./assets/photos/Foto27.jpg";
+import Foto28 from "./assets/photos/Foto28.jpg";
+import Foto29 from "./assets/photos/Foto29.jpg";
+import Foto30 from "./assets/photos/Foto30.jpg";
+import Foto31 from "./assets/photos/Foto31.jpg";
+import Foto32 from "./assets/photos/Foto32.jpg";
+import Foto33 from "./assets/photos/Foto33.jpg";
+import Foto34 from "./assets/photos/Foto34.jpg";
+import Foto35 from "./assets/photos/Foto35.jpg";
+import Foto36 from "./assets/photos/Foto36.jpg";
+import Foto37 from "./assets/photos/Foto37.jpg";
+import Foto38 from "./assets/photos/Foto38.jpg";
+import Foto39 from "./assets/photos/Foto39.jpg";
+import Foto40 from "./assets/photos/Foto40.jpg";
+import Foto41 from "./assets/photos/Foto41.jpg";
+import Foto42 from "./assets/photos/Foto42.jpg";
+import Foto43 from "./assets/photos/Foto43.jpg";
+import Foto44 from "./assets/photos/Foto44.jpg";
+import Foto45 from "./assets/photos/Foto45.jpg";
+import Foto46 from "./assets/photos/Foto46.jpg";
+import Foto47 from "./assets/photos/Foto47.jpg";
+import Foto48 from "./assets/photos/Foto48.jpg";
+import Foto49 from "./assets/photos/Foto49.jpg";
+import Foto50 from "./assets/photos/Foto50.jpg";
+import Foto51 from "./assets/photos/Foto51.jpg";
+import Foto52 from "./assets/photos/Foto52.jpg";
+import Foto53 from "./assets/photos/Foto53.jpg";
+import Foto54 from "./assets/photos/Foto54.jpg";
+import Foto55 from "./assets/photos/Foto55.jpg";
+import Foto56 from "./assets/photos/Foto56.jpg";
+import Foto57 from "./assets/photos/Foto57.jpg";
+import Foto58 from "./assets/photos/Foto58.jpg";
 
 
 /* ============================================================
    🐰💕 BUNNY DA LIV — Jogo Presente para Liv
    Um mundo interativo feito com muito carinho.
 
-   COMO ADICIONAR FOTOS DA LIV:
+   COMO ADICIONAR FotoS DA LIV:
    ─────────────────────────────────────────────────────────────
-   1. Coloque as fotos em: /src/assets/photos/foto1.jpg, foto2.jpg ...
+   1. Coloque as Fotos em: /src/assets/photos/Foto1.jpg, Foto2.jpg ...
    2. No componente <CustomizeScreen>, localize os comentários:
-      // 📸 FOTO DA LIV #1 — substitua aqui
+      // 📸 Foto DA LIV #1 — substitua aqui
    3. Troque o placeholder div por:
-      <img src="/assets/photos/foto1.jpg" alt="Liv"
+      <img src="/assets/photos/Foto1.jpg" alt="Liv"
            style={{width:'100%',height:'100%',objectFit:'cover',borderRadius:16}} />
    ─────────────────────────────────────────────────────────────
    COMO EDITAR TEXTOS:
@@ -835,13 +835,13 @@ function CustomizeScreen({ onBack, bunnyName, setBunnyName, bunnyColor, setBunny
   const [localName, setLocalName] = useState(bunnyName || "Coco");
   const [saved, setSaved] = useState(false);
 
-  const fotosLiv = [
-    foto1, foto2, foto3, foto4, foto5, foto6, foto7, foto8, foto9, foto10,
-    foto11, foto12, foto13, foto14, foto15, foto16, foto17, foto18, foto19, foto20,
-    foto21, foto22, foto23, foto24, foto25, foto26, foto27, foto28, foto29, foto30,
-    foto31, foto32, foto33, foto34, foto35, foto36, foto37, foto38, foto39, foto40,
-    foto41, foto42, foto43, foto44, foto45, foto46, foto47, foto48, foto49, foto50,
-    foto51, foto52, foto53, foto54, foto55, foto56, foto57, foto58
+  const FotosLiv = [
+    Foto1, Foto2, Foto3, Foto4, Foto5, Foto6, Foto7, Foto8, Foto9, Foto10,
+    Foto11, Foto12, Foto13, Foto14, Foto15, Foto16, Foto17, Foto18, Foto19, Foto20,
+    Foto21, Foto22, Foto23, Foto24, Foto25, Foto26, Foto27, Foto28, Foto29, Foto30,
+    Foto31, Foto32, Foto33, Foto34, Foto35, Foto36, Foto37, Foto38, Foto39, Foto40,
+    Foto41, Foto42, Foto43, Foto44, Foto45, Foto46, Foto47, Foto48, Foto49, Foto50,
+    Foto51, Foto52, Foto53, Foto54, Foto55, Foto56, Foto57, Foto58
   ];
 
   const save = () => {
@@ -928,17 +928,17 @@ function CustomizeScreen({ onBack, bunnyName, setBunnyName, bunnyColor, setBunny
           </div>
 
           {/* ════════════════════════════════════════════════════
-              📸  GALERIA DE FOTOS DA LIV
+              📸  GALERIA DE FotoS DA LIV
               ════════════════════════════════════════════════════
-              COMO ADICIONAR AS FOTOS:
+              COMO ADICIONAR AS FotoS:
               1. Coloque os arquivos em: /src/assets/photos/
-                 (foto1.jpg, foto2.jpg, foto3.jpg ...)
+                 (Foto1.jpg, Foto2.jpg, Foto3.jpg ...)
               2. No topo do arquivo, adicione os imports:
-                 import foto1 from './assets/photos/foto1.jpg';
-                 import foto2 from './assets/photos/foto2.jpg';
-                 ... (repita para cada foto)
+                 import Foto1 from './assets/photos/Foto1.jpg';
+                 import Foto2 from './assets/photos/Foto2.jpg';
+                 ... (repita para cada Foto)
               3. Substitua cada div placeholder abaixo por:
-                 <img src={foto1} alt="Liv"
+                 <img src={Foto1} alt="Liv"
                    style={{width:'100%',height:'100%',
                            objectFit:'cover',borderRadius:14}} />
               ════════════════════════════════════════════════════ */}
@@ -957,7 +957,7 @@ function CustomizeScreen({ onBack, bunnyName, setBunnyName, bunnyColor, setBunny
       paddingRight: 4,
     }}
   >
-    {fotosLiv.map((foto, i) => (
+    {FotosLiv.map((Foto, i) => (
       <div
         key={i}
         style={{
@@ -970,7 +970,7 @@ function CustomizeScreen({ onBack, bunnyName, setBunnyName, bunnyColor, setBunny
         }}
       >
         <img
-          src={foto}
+          src={Foto}
           alt={`Foto ${i + 1}`}
           style={{
             width: "100%",
